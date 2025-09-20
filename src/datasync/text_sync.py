@@ -44,18 +44,26 @@ class TextSynchronizer:
         ids = [item['id'] for item in spu_desc]
         descs = [item['course_introduce'] for item in spu_desc]
         tags_list = self.extractor.invoke({'descriptions' : descs})
-        print(tags_list)
-        # tag_properties = []
-        # relations = []
-        # for id, tags in zip(ids,  tags_list):
-        #     for index, tag in enumerate(tags):
-        #         tag_id = '_'.join([str(id), str(index)])
-        #         property = {'id': tag_id, 'name': tag}
-        #         tag_properties.append(property)
-        #         relation = {'start_id': id, 'end_id': tag_id}
-        #         relations.append(relation)
-        # self.neo4j_writer.write_nodes('Tag', tag_properties)
-        # self.neo4j_writer.write_relations('Have', 'SPU','Tag',relations)
+
+        tag_properties = []
+        relations = []
+        for id, tags in zip(ids,  tags_list):
+            for index, tag in enumerate(tags):
+                tag_id = '_'.join([str(id), str(index)])
+                property = {'id': tag_id, 'name': tag}
+                tag_properties.append(property)
+                relation = {'start_id': id, 'end_id': tag_id}
+                relations.append(relation)
+        self.neo4j_writer.write_nodes('知识点', tag_properties)
+        self.neo4j_writer.write_relations('拥有', '课程','知识点',relations)
+    def creat_knowledge_point_with_subject(self):
+        cypher = '''
+            MATCH (n1:课程)-[r:拥有]->(n2:知识点)
+            MATCH (n1:课程)-[r:属于]->(n3:科目)
+            MERGE (n3)-[new_r:拥有]->(n2)
+            '''
+        self.neo4j_writer.driver.execute_query(cypher)
 if __name__ == '__main__':
     text_sync = TextSynchronizer()
-    text_sync.sync_tag()
+    # text_sync.sync_tag()
+    text_sync.creat_knowledge_point_with_subject()
