@@ -138,7 +138,7 @@ class TableSynchronizer:
         self.neo4j_writer.write_relations('属于', '视频', '章节', properties)
     def create_test_paper_with_course(self):
         sql = '''
-            select id as start_id, course_id as end_id
+            select id as end_id, course_id as start_id
             from test_paper'''
         properties = self.mysql_reader.read(sql)
         self.neo4j_writer.write_relations('拥有', '课程', '试卷', properties)
@@ -165,8 +165,14 @@ class TableSynchronizer:
             '''
         properties = self.mysql_reader.read(sql)
         self.neo4j_writer.write_relations('拥有', '课程', '知识点', properties)
-
-
+    def create_question_with_course(self):
+        sql = '''
+        SELECT 
+        id as end_id, course_id as start_id
+        FROM test_question_info
+            '''
+        properties = self.mysql_reader.read(sql)
+        self.neo4j_writer.write_relations('拥有', '课程', '题目', properties)
     def create_user_info_node(self):
         sql = '''
             select id , real_name as name
@@ -205,27 +211,28 @@ if __name__ == '__main__':
     t = TableSynchronizer()
 
     # t.create_base_category_info_node()
-    t.create_base_subject_info_node()
-    t.create_course_info_node()
-    t.create_chapter_info_node()
-    t.create_teacher_info_node()
-    t.create_origin_price_info_node()
-    t.create_video_info_node()
-    t.create_test_paper_node()
-    t.create_test_question_info_node()
-    t.create_knowledge_point_node()
+    # t.create_base_subject_info_node()
+    # t.create_course_info_node()
+    # t.create_chapter_info_node()
+    # t.create_teacher_info_node()
+    # t.create_origin_price_info_node()
+    # t.create_video_info_node()
+    # t.create_test_paper_node()
+    # t.create_test_question_info_node()
+    # t.create_knowledge_point_node()
 
     # t.create_base_category_with_base_subject()
-    t.create_base_subject_with_course()
-    t.create_teacher_with_course()
-    t.create_origin_price_with_course()
-    t.create_course_with_chapter()
-    t.create_video_with_chapter()
-    t.create_test_paper_with_course()
-    t.create_test_question_with_test_paper()
-    t.create_knowledge_point_with_test_question()
-    t.create_knowledge_point_with_course()
-
-    t.create_user_info_node()
-    t.create_user_with_course()
-    t.create_test_question_with_user()
+    # t.create_base_subject_with_course()
+    # t.create_teacher_with_course()
+    # t.create_origin_price_with_course()
+    # t.create_course_with_chapter()
+    # t.create_video_with_chapter()
+    # t.create_test_paper_with_course()
+    # t.create_test_question_with_test_paper()
+    # t.create_knowledge_point_with_test_question()
+    # t.create_knowledge_point_with_course()
+    t.create_question_with_course()
+    #
+    # t.create_user_info_node()
+    # t.create_user_with_course()
+    # t.create_test_question_with_user()

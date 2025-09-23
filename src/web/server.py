@@ -1,6 +1,7 @@
+
+import os
 from dotenv import load_dotenv
 load_dotenv()
-
 from langchain_core.output_parsers import JsonOutputParser,StrOutputParser
 from langchain_core.prompts import PromptTemplate
 from langchain_deepseek import ChatDeepSeek
@@ -13,7 +14,7 @@ from configuration import config
 
 class ChatService:
     def __init__(self):
-        self.llm = ChatDeepSeek(model='deepseek-chat',api_key=config.API_KEY)
+        self.llm = ChatDeepSeek(model='deepseek-chat',api_key=os.getenv('DEEPSEEK_API_KEY'))
         self.embedding_model = HuggingFaceEmbeddings(model_name='BAAI/bge-base-zh-v1.5',
                                                 encode_kwargs={'normalize_embedding': True}, )
 
@@ -75,7 +76,7 @@ class ChatService:
 
             用户问题：{question}
 
-            知识图谱结构信息：{schema_info}
+            知识图谱结构信息：{schema_info}，分清属于和拥有
 
             要求：
             1. 生成参数化Cypher查询语句，用param_0, param_1等代替具体值
@@ -115,7 +116,7 @@ class ChatService:
         aligned_entities = self.entity_align(entities_to_align)
         print(aligned_entities)
         query_result = self.execute_query(cypher,aligned_entities)
-        print(query_result)
+        # print(query_result)
         answer = self._generate_answer(question,query_result)
         print(answer)
         return answer
@@ -124,7 +125,7 @@ class ChatService:
         return self.graph.query(cypher,params=params)
     def _generate_answer(self,question,query_result):
         prompt = '''
-                你是一个智能客服，根据用户问题，以及数据库查询结果生成一段简洁、准确的自然语言回答，可以剔除一些非常错误的结果，但不能自己生成没有的结果。
+                你是一个智能客服，根据用户问题，以及数据库查询结果生成一段简洁、准确的自然语言回答，尽量保留数据库返回的结果。
                 用户问题: {question}
                 数据库返回结果: {query_result}
             '''
@@ -134,4 +135,4 @@ class ChatService:
 
 if __name__ == '__main__':
     service = ChatService()
-    service.chat('Java开发要学习什么课程')
+    service.chat('Java相关的课程')

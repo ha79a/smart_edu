@@ -1,2 +1,10 @@
 /.idea
 /.venv
+/src/models/uie/uie_base_pytorch/
+/src/models/uie/uie_pytorch_main/checkpoint_chapter/
+/src/models/uie/uie_pytorch_main/checkpoint_course/
+/uie_base_pytorch.zip
+/src/models/uie/uie_pytorch_main/checkpoint_question/
+/src/models/uie/data/
+
+/.env

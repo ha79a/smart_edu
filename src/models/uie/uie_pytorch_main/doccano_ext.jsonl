@@ -1,0 +1,160 @@
+{"id": 1, "text": "下面哪些函数是public void aMethod(){...}的重载函数?", "entities": [{"id": 1, "label": "知识点", "start_offset": 34, "end_offset": 38}], "relations": []}
+{"id": 2, "text": "main方法是Java程序执行的入口点，关于main方法的方法描述，以下哪项是合法的", "entities": [{"id": 2, "label": "知识点", "start_offset": 7, "end_offset": 13}, {"id": 3, "label": "知识点", "start_offset": 22, "end_offset": 28}], "relations": []}
+{"id": 3, "text": "表单中的数据要提交到哪里处理,由表单的属性指定( )", "entities": [{"id": 4, "label": "知识点", "start_offset": 0, "end_offset": 2}, {"id": 5, "label": "知识点", "start_offset": 16, "end_offset": 21}], "relations": []}
+{"id": 4, "text": "jquery中从DOM中删除所有匹配的元素，下面哪个可以实现？", "entities": [{"id": 6, "label": "知识点", "start_offset": 0, "end_offset": 6}, {"id": 7, "label": "知识点", "start_offset": 8, "end_offset": 11}], "relations": []}
+{"id": 5, "text": "以下关于jQuery的描述正确的是（ ）", "entities": [{"id": 8, "label": "知识点", "start_offset": 4, "end_offset": 10}], "relations": []}
+{"id": 6, "text": "下列选项不属于基本数据类型的是（）", "entities": [{"id": 9, "label": "知识点", "start_offset": 7, "end_offset": 13}], "relations": []}
+{"id": 7, "text": "下列程序执行的结果是public static void main(String[] args) {int x = 5;System.out.println(x*=5);}", "entities": [{"id": 10, "label": "知识点", "start_offset": 2, "end_offset": 6}], "relations": []}
+{"id": 8, "text": "关于下列代码说法正确的是：（）。public static void main(String[] args) {int words = 40;System.out.println(words);System.out.println(computers);words = 67.9;}", "entities": [{"id": 11, "label": "知识点", "start_offset": 4, "end_offset": 6}], "relations": []}
+{"id": 9, "text": "（操作符）有如下代码：int a = 5;int b =5+a++;问执行完之后，b 的结果是多少？", "entities": [{"id": 12, "label": "知识点", "start_offset": 1, "end_offset": 4}], "relations": []}
+{"id": 10, "text": "下列程序运行的结果是（）public static void main(String[] args) {int[] a = new int[10];System.out.println(a[10]);}", "entities": [{"id": 13, "label": "知识点", "start_offset": 2, "end_offset": 4}], "relations": []}
+{"id": 11, "text": "定义数组int[] a={14443,433225}; int[] b=a;则b.length的值为 （）", "entities": [{"id": 14, "label": "知识点", "start_offset": 0, "end_offset": 4}], "relations": []}
+{"id": 12, "text": "定义了二维数组int a[6][7]，数组元素a[3][4]前的数组元素个数为()", "entities": [{"id": 15, "label": "知识点", "start_offset": 3, "end_offset": 7}], "relations": []}
+{"id": 13, "text": "下列数组定义正确的是()", "entities": [{"id": 16, "label": "知识点", "start_offset": 2, "end_offset": 4}], "relations": []}
+{"id": 14, "text": "下列选项说法错误的是()", "entities": [], "relations": []}
+{"id": 15, "text": "程序Test.java编译运行后输出的结果是( )。public class Test {String s1=\"java\";public static void main(String args[]) {int z=2;Test t=new Test();System.out.println(t.s1+z);}", "entities": [{"id": 17, "label": "知识点", "start_offset": 0, "end_offset": 2}, {"id": 18, "label": "知识点", "start_offset": 11, "end_offset": 15}], "relations": []}
+{"id": 16, "text": "以下描述成员变量和局部变量的区别正确的是()", "entities": [{"id": 19, "label": "知识点", "start_offset": 4, "end_offset": 8}, {"id": 20, "label": "知识点", "start_offset": 9, "end_offset": 13}], "relations": []}
+{"id": 17, "text": "下列选项中关于Java中super关键字的说法错误的是（ ）", "entities": [{"id": 21, "label": "知识点", "start_offset": 12, "end_offset": 20}], "relations": []}
+{"id": 18, "text": "下列关于static的描述正确的是（）", "entities": [{"id": 22, "label": "知识点", "start_offset": 4, "end_offset": 10}], "relations": []}
+{"id": 19, "text": "下面关于多态性的说法，正确的是（）", "entities": [{"id": 23, "label": "知识点", "start_offset": 4, "end_offset": 7}], "relations": []}
+{"id": 20, "text": "给定两个java程序，如下：public interface Face{int counter = 40;}public class Test implements Face{private static int counter;public static void main(String[] args) {System.out.println(++counter) ;}}Test.java的编译运行结果是( )。", "entities": [{"id": 24, "label": "知识点", "start_offset": 198, "end_offset": 202}, {"id": 25, "label": "知识点", "start_offset": 4, "end_offset": 10}], "relations": []}
+{"id": 21, "text": "下列不属于Java中元注解的是（）", "entities": [{"id": 26, "label": "知识点", "start_offset": 5, "end_offset": 13}], "relations": []}
+{"id": 22, "text": "下面描述错误的是 （）", "entities": [], "relations": []}
+{"id": 23, "text": "当方法遇到异常(编译时异常)又不知如何处理时，下列哪种说法是正确的（）", "entities": [{"id": 27, "label": "知识点", "start_offset": 5, "end_offset": 7}, {"id": 28, "label": "知识点", "start_offset": 8, "end_offset": 13}], "relations": []}
+{"id": 24, "text": "jsp最终被运行的文件类型是( )", "entities": [{"id": 29, "label": "知识点", "start_offset": 0, "end_offset": 3}, {"id": 30, "label": "知识点", "start_offset": 9, "end_offset": 13}], "relations": []}
+{"id": 25, "text": "以下( )标签属于JSTL核心标签库", "entities": [{"id": 31, "label": "知识点", "start_offset": 9, "end_offset": 18}], "relations": []}
+{"id": 26, "text": "使用RabbitMQ有什么好处？", "entities": [{"id": 32, "label": "知识点", "start_offset": 2, "end_offset": 10}], "relations": []}
+{"id": 27, "text": "springcloud 包含那些组件", "entities": [{"id": 33, "label": "知识点", "start_offset": 0, "end_offset": 12}], "relations": []}
+{"id": 28, "text": "关于DriverManager类下列说法正确的是", "entities": [{"id": 34, "label": "知识点", "start_offset": 2, "end_offset": 16}], "relations": []}
+{"id": 29, "text": "1. 实现下列哪个接口，可以启用序列化功能(   )", "entities": [{"id": 35, "label": "知识点", "start_offset": 9, "end_offset": 11}, {"id": 36, "label": "知识点", "start_offset": 16, "end_offset": 21}], "relations": []}
+{"id": 30, "text": "如果需要从文件中读取数据，则可以在程序中创建哪一个类的对象（）", "entities": [{"id": 37, "label": "知识点", "start_offset": 4, "end_offset": 12}], "relations": []}
+{"id": 31, "text": "ArrayList和Vector的区别说法正确的是(   )", "entities": [{"id": 38, "label": "知识点", "start_offset": 0, "end_offset": 9}, {"id": 39, "label": "知识点", "start_offset": 10, "end_offset": 16}], "relations": []}
+{"id": 32, "text": "Set集合的特点是(    )", "entities": [{"id": 40, "label": "知识点", "start_offset": 0, "end_offset": 5}], "relations": []}
+{"id": 33, "text": "使用UDP套接字通信时，哪个方法用于接收数据", "entities": [{"id": 41, "label": "知识点", "start_offset": 2, "end_offset": 8}], "relations": []}
+{"id": 34, "text": "public static void main(String[] args) {ArrayList list = new ArrayList<>();list.add(\"java\");list.add(\"aaa\");list.add(\"java\");list.add(\"java\");list.add(\"bbb\");//请选择此处输入的代码，保证删除list集合中的所有javafor (Object obj : list) {System.out.println(obj);}}", "entities": [{"id": 42, "label": "知识点", "start_offset": 175, "end_offset": 181}], "relations": []}
+{"id": 35, "text": "下列代码执行结果正确的是（）public class Base {public Base() {}static void show(ArrayList arr) {arr.add(2);arr = new ArrayList();arr.add(3);arr.add(4);}public static void main(String[] args) {Base b = new Base();ArrayList arr = new ArrayList();arr.add(2);show(arr);System.out.println(arr.get(1));}}", "entities": [{"id": 43, "label": "知识点", "start_offset": 2, "end_offset": 4}], "relations": []}
+{"id": 36, "text": "如果在关闭socket时发生一个IO错误，会抛出__。", "entities": [{"id": 44, "label": "知识点", "start_offset": 5, "end_offset": 11}, {"id": 45, "label": "知识点", "start_offset": 16, "end_offset": 20}], "relations": []}
+{"id": 37, "text": "__类的对象中包含有Internet地址。", "entities": [{"id": 46, "label": "知识点", "start_offset": 10, "end_offset": 20}], "relations": []}
+{"id": 38, "text": "String类中的getBytes()方法的作用是(    )", "entities": [{"id": 47, "label": "知识点", "start_offset": 0, "end_offset": 7}, {"id": 48, "label": "知识点", "start_offset": 9, "end_offset": 21}], "relations": []}
+{"id": 39, "text": "使用反射机制获取一个类的属性，下列关于getField()方法说法正确的是", "entities": [{"id": 49, "label": "知识点", "start_offset": 2, "end_offset": 6}, {"id": 50, "label": "知识点", "start_offset": 19, "end_offset": 31}], "relations": []}
+{"id": 40, "text": "String类charAt()方法作用是 (    )", "entities": [{"id": 51, "label": "知识点", "start_offset": 0, "end_offset": 7}, {"id": 52, "label": "知识点", "start_offset": 7, "end_offset": 17}], "relations": []}
+{"id": 41, "text": "截取字符串的方法是(    )", "entities": [{"id": 53, "label": "知识点", "start_offset": 2, "end_offset": 5}], "relations": []}
+{"id": 42, "text": "\"如下代码创建一个新线程并启动线程：Runnable target=new MyRunnable();Thread myThread=new Thread(target);问：如下哪些类可以创建target对象，并能编译正确？\"", "entities": [{"id": 54, "label": "知识点", "start_offset": 5, "end_offset": 12}, {"id": 55, "label": "知识点", "start_offset": 13, "end_offset": 17}], "relations": []}
+{"id": 43, "text": "HTML的注释标签是哪个", "entities": [{"id": 56, "label": "知识点", "start_offset": 0, "end_offset": 4}], "relations": []}
+{"id": 44, "text": "文档声明的正确写法是哪个", "entities": [{"id": 57, "label": "知识点", "start_offset": 0, "end_offset": 4}], "relations": []}
+{"id": 45, "text": "下列转义字符表示版权的是", "entities": [{"id": 58, "label": "知识点", "start_offset": 2, "end_offset": 6}], "relations": []}
+{"id": 46, "text": "以下关于class和id的说法不正确的是( )", "entities": [{"id": 59, "label": "知识点", "start_offset": 4, "end_offset": 9}, {"id": 60, "label": "知识点", "start_offset": 10, "end_offset": 12}], "relations": []}
+{"id": 47, "text": "在超链接中，当鼠标移入超链接时，让超链接文字颜色为绿色，下列代码实现正确的是( )", "entities": [{"id": 61, "label": "知识点", "start_offset": 1, "end_offset": 4}], "relations": []}
+{"id": 48, "text": "阅读下面CSS代码，下面选项中与该代码段效果等同的是.box { margin:10px 5px; margin-right:10px; margin-top:5px; }", "entities": [{"id": 62, "label": "知识点", "start_offset": 4, "end_offset": 7}], "relations": []}
+{"id": 49, "text": "下面哪个对于CSS继承的介绍是错误的( )", "entities": [{"id": 63, "label": "知识点", "start_offset": 6, "end_offset": 11}], "relations": []}
+{"id": 50, "text": "请判断以下说法是否正确：如需定义元素内容与边框间的空间，可使用padding 属性，并可使用负值", "entities": [{"id": 64, "label": "知识点", "start_offset": 16, "end_offset": 20}, {"id": 65, "label": "知识点", "start_offset": 21, "end_offset": 27}, {"id": 66, "label": "知识点", "start_offset": 31, "end_offset": 41}, {"id": 67, "label": "知识点", "start_offset": 46, "end_offset": 48}], "relations": []}
+{"id": 51, "text": "在CSS中，下面关于样式“#container, .main{font-size:12px;}”与“#container .main{font-size:14px;}”的说法正确的是( )", "entities": [{"id": 68, "label": "知识点", "start_offset": 1, "end_offset": 4}], "relations": []}
+{"id": 52, "text": "若某个标签里的内容超过标签的尺寸，则超出的内容自动隐藏的CSS样式是", "entities": [{"id": 69, "label": "知识点", "start_offset": 28, "end_offset": 33}], "relations": []}
+{"id": 53, "text": "能使文本缩进的CSS样式属性是哪个( )", "entities": [{"id": 70, "label": "知识点", "start_offset": 2, "end_offset": 6}, {"id": 71, "label": "知识点", "start_offset": 7, "end_offset": 12}], "relations": []}
+{"id": 54, "text": "在HTML中，通过(  )可以实现鼠标悬停在超链接上时，为无下划线的效果", "entities": [{"id": 72, "label": "知识点", "start_offset": 1, "end_offset": 5}], "relations": []}
+{"id": 55, "text": "禁用表单项，表单项不可修改同时不会被提交需要设置以下哪个属性", "entities": [{"id": 73, "label": "知识点", "start_offset": 2, "end_offset": 5}], "relations": []}
+{"id": 56, "text": "以下对transition-property属性介绍正确是", "entities": [{"id": 74, "label": "知识点", "start_offset": 3, "end_offset": 24}], "relations": []}
+{"id": 57, "text": "以下写法正确的是( )", "entities": [], "relations": []}
+{"id": 58, "text": "下列关于Spark的local模式描述错误的是？", "entities": [{"id": 75, "label": "知识点", "start_offset": 4, "end_offset": 9}, {"id": 76, "label": "知识点", "start_offset": 10, "end_offset": 17}], "relations": []}
+{"id": 59, "text": "通过哪个属性可以设置字体的颜色( )", "entities": [{"id": 77, "label": "知识点", "start_offset": 4, "end_offset": 6}], "relations": []}
+{"id": 60, "text": "hadoop中排序，发生在哪个阶段? [单选题]", "entities": [{"id": 78, "label": "知识点", "start_offset": 0, "end_offset": 6}], "relations": []}
+{"id": 61, "text": "下面哪个描述是正确的( )", "entities": [], "relations": []}
+{"id": 62, "text": "DataFrame 和RDD 最大的区别", "entities": [{"id": 79, "label": "知识点", "start_offset": 0, "end_offset": 9}, {"id": 80, "label": "知识点", "start_offset": 11, "end_offset": 14}], "relations": []}
+{"id": 63, "text": "网页中进行换行使用哪个标签", "entities": [{"id": 81, "label": "知识点", "start_offset": 0, "end_offset": 2}], "relations": []}
+{"id": 64, "text": "HA中状态管理模块，描述正确的是（多选）", "entities": [{"id": 82, "label": "知识点", "start_offset": 0, "end_offset": 2}, {"id": 83, "label": "知识点", "start_offset": 3, "end_offset": 9}], "relations": []}
+{"id": 65, "text": "下列关于DStream转换描述正确的是？[多选题]", "entities": [{"id": 84, "label": "知识点", "start_offset": 4, "end_offset": 13}], "relations": []}
+{"id": 66, "text": "三个表进行join连接时，会产生几个MRjob? [单选题]*", "entities": [{"id": 85, "label": "知识点", "start_offset": 5, "end_offset": 11}, {"id": 86, "label": "知识点", "start_offset": 18, "end_offset": 23}], "relations": []}
+{"id": 67, "text": "如何导出hive表中的数据？", "entities": [{"id": 87, "label": "知识点", "start_offset": 4, "end_offset": 9}], "relations": []}
+{"id": 68, "text": "下列关于spark数据倾斜问题调优方案不合理的是", "entities": [{"id": 88, "label": "知识点", "start_offset": 4, "end_offset": 9}, {"id": 89, "label": "知识点", "start_offset": 9, "end_offset": 13}], "relations": []}
+{"id": 69, "text": "对于同一个消费组中的消费者，消费者个数超过topic的分区的情况下，下列描述正确的是？[单选题]", "entities": [{"id": 90, "label": "知识点", "start_offset": 21, "end_offset": 26}], "relations": []}
+{"id": 70, "text": "Kafka Controller的在集群中的作用描述正确的是？[多选题]", "entities": [{"id": 91, "label": "知识点", "start_offset": 0, "end_offset": 16}, {"id": 92, "label": "知识点", "start_offset": 18, "end_offset": 20}], "relations": []}
+{"id": 71, "text": "Scala关于变量定义、赋值，错误的是（）", "entities": [{"id": 93, "label": "知识点", "start_offset": 0, "end_offset": 5}, {"id": 94, "label": "知识点", "start_offset": 7, "end_offset": 11}, {"id": 95, "label": "知识点", "start_offset": 12, "end_offset": 14}], "relations": []}
+{"id": 72, "text": "事实表描述正确的是？", "entities": [], "relations": []}
+{"id": 73, "text": "ServletContext对象被创建时设置初始化值，使用如下(B)方法", "entities": [{"id": 96, "label": "知识点", "start_offset": 0, "end_offset": 16}], "relations": []}
+{"id": 74, "text": "JAVAWeb中的原生组件( )", "entities": [{"id": 97, "label": "知识点", "start_offset": 0, "end_offset": 7}], "relations": []}
+{"id": 75, "text": "请判断以下哪个说法是正确的", "entities": [], "relations": []}
+{"id": 76, "text": "若要求“查询选修了3门以上（不包含3门）课程的学生的学生号”，正确的SQL语句是", "entities": [{"id": 98, "label": "知识点", "start_offset": 34, "end_offset": 39}], "relations": []}
+{"id": 77, "text": "在JDBC中使用事务,想要回滚事务事务的方法是什么？", "entities": [{"id": 99, "label": "知识点", "start_offset": 1, "end_offset": 5}], "relations": []}
+{"id": 78, "text": "springMVC是通过( )来将前端的请求分发到各控制器的?", "entities": [{"id": 100, "label": "知识点", "start_offset": 0, "end_offset": 9}, {"id": 101, "label": "知识点", "start_offset": 17, "end_offset": 19}, {"id": 102, "label": "知识点", "start_offset": 26, "end_offset": 29}], "relations": []}
+{"id": 79, "text": "Spring 各模块之间关系( )", "entities": [{"id": 103, "label": "知识点", "start_offset": 0, "end_offset": 10}], "relations": []}
+{"id": 80, "text": "下列关于git命令表述不正确的是（）", "entities": [{"id": 104, "label": "知识点", "start_offset": 4, "end_offset": 9}], "relations": []}
+{"id": 81, "text": "spring整合Mybatis时核心类是( )", "entities": [{"id": 105, "label": "知识点", "start_offset": 0, "end_offset": 6}, {"id": 106, "label": "知识点", "start_offset": 8, "end_offset": 15}], "relations": []}
+{"id": 82, "text": "MyBatis中用于实现动态SQL的元素( )", "entities": [{"id": 107, "label": "知识点", "start_offset": 0, "end_offset": 7}, {"id": 108, "label": "知识点", "start_offset": 12, "end_offset": 17}], "relations": []}
+{"id": 83, "text": "十六进制中1F转换成十进制是多少( )", "entities": [{"id": 109, "label": "知识点", "start_offset": 0, "end_offset": 4}], "relations": []}
+{"id": 84, "text": "以下哪个是超链接标签的正确写法( )", "entities": [{"id": 110, "label": "知识点", "start_offset": 5, "end_offset": 10}], "relations": []}
+{"id": 85, "text": "下列程序中alert按顺序分别弹出( )var a = 10;function test() {a = 100;alert(a);alert(this.a);var a;alert(a);}test();", "entities": [{"id": 111, "label": "知识点", "start_offset": 5, "end_offset": 10}], "relations": []}
+{"id": 86, "text": "下面代码的输出是什么?( )function checkAge(data) {if (data === { age: 18 }) {console.log(\"You are an adult!\");} else if (data == { age: 18 }) {console.log(\"You are still an adult.\");} else {console.log(`Hmm.. You dont have an age I guess`);}}checkAge({ age: 18 });", "entities": [], "relations": []}
+{"id": 87, "text": "下列关于逻辑运算符，正确的是？", "entities": [{"id": 112, "label": "知识点", "start_offset": 4, "end_offset": 9}], "relations": []}
+{"id": 88, "text": "下列有关方法引用和构造引用的写法正确的是 ( )", "entities": [{"id": 113, "label": "知识点", "start_offset": 4, "end_offset": 8}, {"id": 114, "label": "知识点", "start_offset": 9, "end_offset": 13}], "relations": []}
+{"id": 89, "text": "下面代码输出的结果是( )for (let i = 0; i < 3; i++) {setTimeout(() => {console.log(i)})}for (var i = 0; i < 3; i++) {setTimeout(() => {console.log(i)})}", "entities": [], "relations": []}
+{"id": 90, "text": "以下哪个命令用来创建分支( )", "entities": [{"id": 115, "label": "知识点", "start_offset": 4, "end_offset": 6}, {"id": 116, "label": "知识点", "start_offset": 8, "end_offset": 12}], "relations": []}
+{"id": 91, "text": "CSS中的选择器不包括( )", "entities": [{"id": 117, "label": "知识点", "start_offset": 0, "end_offset": 3}, {"id": 118, "label": "知识点", "start_offset": 5, "end_offset": 8}], "relations": []}
+{"id": 92, "text": "元素在页面上所占实际宽度是以下哪个( )", "entities": [{"id": 119, "label": "知识点", "start_offset": 0, "end_offset": 2}], "relations": []}
+{"id": 93, "text": "下面哪个说法是正确的( )", "entities": [], "relations": []}
+{"id": 94, "text": "下面选项中，可以设置页面中某个DIV标签相对页面水平居中的CSS样式是( )", "entities": [{"id": 120, "label": "知识点", "start_offset": 15, "end_offset": 20}, {"id": 121, "label": "知识点", "start_offset": 29, "end_offset": 34}], "relations": []}
+{"id": 95, "text": "以下哪个命令可以终止一个用户的所有进程？", "entities": [{"id": 122, "label": "知识点", "start_offset": 17, "end_offset": 19}], "relations": []}
+{"id": 96, "text": "关于wait()和sleep()描述正确是是", "entities": [{"id": 123, "label": "知识点", "start_offset": 2, "end_offset": 8}, {"id": 124, "label": "知识点", "start_offset": 9, "end_offset": 16}], "relations": []}
+{"id": 97, "text": "下面关于tomcat服务器描述正确的是（）", "entities": [{"id": 125, "label": "知识点", "start_offset": 4, "end_offset": 13}], "relations": []}
+{"id": 98, "text": "以下哪种是javascript用来创建对象的方式： ( )", "entities": [{"id": 126, "label": "知识点", "start_offset": 5, "end_offset": 15}], "relations": []}
+{"id": 99, "text": "在jquery中，想要给元素添加样式，下面哪一个是正确的？", "entities": [{"id": 127, "label": "知识点", "start_offset": 1, "end_offset": 7}], "relations": []}
+{"id": 100, "text": "设置session有效时间的方法是（）", "entities": [{"id": 128, "label": "知识点", "start_offset": 2, "end_offset": 9}], "relations": []}
+{"id": 101, "text": "页面实现文件上传功能，以下描述错误的（）", "entities": [{"id": 129, "label": "知识点", "start_offset": 4, "end_offset": 8}], "relations": []}
+{"id": 102, "text": "下面不是CSS选择器的（）", "entities": [{"id": 130, "label": "知识点", "start_offset": 4, "end_offset": 7}], "relations": []}
+{"id": 103, "text": "下面哪种不是jQuery的选择器？（）", "entities": [{"id": 131, "label": "知识点", "start_offset": 6, "end_offset": 12}], "relations": []}
+{"id": 104, "text": "下列常用sink 中描述正确的是？[多选题]", "entities": [{"id": 132, "label": "知识点", "start_offset": 4, "end_offset": 8}], "relations": []}
+{"id": 105, "text": "下面哪个是zookeeper的临时顺序编号目录节点？", "entities": [{"id": 133, "label": "知识点", "start_offset": 5, "end_offset": 14}], "relations": []}
+{"id": 106, "text": "以下正确描述XML语法规则的选项( )", "entities": [{"id": 134, "label": "知识点", "start_offset": 6, "end_offset": 9}], "relations": []}
+{"id": 107, "text": "下面有关HTTP协议的说法不正确的是（ ）", "entities": [{"id": 135, "label": "知识点", "start_offset": 4, "end_offset": 10}], "relations": []}
+{"id": 108, "text": "http协议中关于get请求与post请求说法正确的是( )", "entities": [{"id": 136, "label": "知识点", "start_offset": 0, "end_offset": 6}, {"id": 137, "label": "知识点", "start_offset": 9, "end_offset": 14}, {"id": 138, "label": "知识点", "start_offset": 15, "end_offset": 21}], "relations": []}
+{"id": 109, "text": "在使用Spring表单标签之前，需要在jsp页面上先引入标签库:<%@ taglib prefix= fm\" uri=\" http: //www. spr ingfr amework. org/tags/form %>那么在 此页面上使用spring标签正确的是( )", "entities": [{"id": 139, "label": "知识点", "start_offset": 3, "end_offset": 9}], "relations": []}
+{"id": 110, "text": "删除用户账号命令是哪个？", "entities": [{"id": 140, "label": "知识点", "start_offset": 0, "end_offset": 4}], "relations": []}
+{"id": 111, "text": "下列关于Redis持久化描述中错误的是？", "entities": [{"id": 141, "label": "知识点", "start_offset": 4, "end_offset": 9}], "relations": []}
+{"id": 112, "text": "有关于mysql视图错误的选项是？", "entities": [{"id": 142, "label": "知识点", "start_offset": 3, "end_offset": 8}], "relations": []}
+{"id": 113, "text": "Maven重要的依赖范围有哪些（）（多选）", "entities": [{"id": 143, "label": "知识点", "start_offset": 0, "end_offset": 5}], "relations": []}
+{"id": 114, "text": "使用request 对象的getParameter()方法可以读取页面输入信息对应标签的哪个属性值( )", "entities": [{"id": 144, "label": "知识点", "start_offset": 2, "end_offset": 9}, {"id": 145, "label": "知识点", "start_offset": 13, "end_offset": 27}], "relations": []}
+{"id": 115, "text": "下列算子中返回值可以是一个集合的是？[多选题]", "entities": [{"id": 146, "label": "知识点", "start_offset": 2, "end_offset": 4}], "relations": []}
+{"id": 116, "text": "sparksql是spark用于处理什么数据的模块？", "entities": [{"id": 147, "label": "知识点", "start_offset": 0, "end_offset": 8}, {"id": 148, "label": "知识点", "start_offset": 9, "end_offset": 14}], "relations": []}
+{"id": 117, "text": "Namenode在启动时自动进入安全模式，在安全模式阶段，说法错误的是 [单选题]", "entities": [{"id": 149, "label": "知识点", "start_offset": 0, "end_offset": 8}], "relations": []}
+{"id": 118, "text": "关于JVM的类加载机制描述不正确的是？", "entities": [{"id": 150, "label": "知识点", "start_offset": 2, "end_offset": 5}], "relations": []}
+{"id": 119, "text": "关于synchronize和Lock锁的区别描述正确的是？", "entities": [{"id": 151, "label": "知识点", "start_offset": 2, "end_offset": 13}, {"id": 152, "label": "知识点", "start_offset": 14, "end_offset": 19}], "relations": []}
+{"id": 120, "text": "以下描述正确的是", "entities": [], "relations": []}
+{"id": 121, "text": "关于数组的常用算法，下列说法错误的是", "entities": [{"id": 153, "label": "知识点", "start_offset": 2, "end_offset": 4}], "relations": []}
+{"id": 122, "text": "对Shuffle中的缓冲区描述不正确的是？", "entities": [{"id": 154, "label": "知识点", "start_offset": 1, "end_offset": 8}], "relations": []}
+{"id": 123, "text": "用户编写了一个文本文件a.txt，想将该文件改名为txt.a,下面命令正确的是？", "entities": [{"id": 155, "label": "知识点", "start_offset": 7, "end_offset": 11}], "relations": []}
+{"id": 124, "text": "下面选项中（）能获得焦点", "entities": [{"id": 156, "label": "知识点", "start_offset": 10, "end_offset": 12}], "relations": []}
+{"id": 125, "text": "下列哪个为JSP的注释标签()", "entities": [{"id": 157, "label": "知识点", "start_offset": 5, "end_offset": 8}], "relations": []}
+{"id": 126, "text": "如何创建Cookie( )", "entities": [{"id": 158, "label": "知识点", "start_offset": 4, "end_offset": 10}], "relations": []}
+{"id": 127, "text": "cookie默认情况下如何被清除（）", "entities": [{"id": 159, "label": "知识点", "start_offset": 0, "end_offset": 6}], "relations": []}
+{"id": 128, "text": "关于ApplicationContext接口，下列说法错误的是", "entities": [{"id": 160, "label": "知识点", "start_offset": 2, "end_offset": 20}], "relations": []}
+{"id": 129, "text": "表单元素的type属性的取值可以是（多选）", "entities": [{"id": 161, "label": "知识点", "start_offset": 0, "end_offset": 2}], "relations": []}
+{"id": 130, "text": "请选择结果为真的选项（  ）", "entities": [], "relations": []}
+{"id": 131, "text": "关于computed属性介绍错误的是", "entities": [{"id": 162, "label": "知识点", "start_offset": 2, "end_offset": 10}], "relations": []}
+{"id": 132, "text": "关于插槽slot说明错误的是", "entities": [{"id": 163, "label": "知识点", "start_offset": 2, "end_offset": 8}], "relations": []}
+{"id": 133, "text": "下列选项中对基本类型和复杂类型理解正确的是( )", "entities": [{"id": 164, "label": "知识点", "start_offset": 6, "end_offset": 10}, {"id": 165, "label": "知识点", "start_offset": 11, "end_offset": 15}], "relations": []}
+{"id": 134, "text": "阻止默认行为，以下代码正确的是（）?", "entities": [{"id": 166, "label": "知识点", "start_offset": 0, "end_offset": 6}], "relations": []}
+{"id": 135, "text": "以下说法，正确的是（）?", "entities": [], "relations": []}
+{"id": 136, "text": "react属于什么模式的框架( )", "entities": [{"id": 167, "label": "知识点", "start_offset": 0, "end_offset": 5}], "relations": []}
+{"id": 137, "text": "在state修改后哪个生命周期不会执行( )", "entities": [{"id": 168, "label": "知识点", "start_offset": 1, "end_offset": 6}], "relations": []}
+{"id": 138, "text": "改变store内state的惟一途径是( )", "entities": [{"id": 169, "label": "知识点", "start_offset": 2, "end_offset": 7}, {"id": 170, "label": "知识点", "start_offset": 8, "end_offset": 13}], "relations": []}
+{"id": 139, "text": "HBase性能优化包含下面的哪些选项？", "entities": [{"id": 171, "label": "知识点", "start_offset": 0, "end_offset": 5}, {"id": 172, "label": "知识点", "start_offset": 5, "end_offset": 9}], "relations": []}
+{"id": 140, "text": "Promise构造函数是同步执行还是异步执行，那么 then 方法呢（）？", "entities": [{"id": 173, "label": "知识点", "start_offset": 0, "end_offset": 7}], "relations": []}
+{"id": 141, "text": "关于vue配置对象属性描述错误的是", "entities": [{"id": 174, "label": "知识点", "start_offset": 2, "end_offset": 5}], "relations": []}
+{"id": 142, "text": "HTTP 协议请求报文不包括哪个( )", "entities": [{"id": 175, "label": "知识点", "start_offset": 0, "end_offset": 7}], "relations": []}
+{"id": 143, "text": "AJAX中通过哪个API来获取来自服务器的响应", "entities": [{"id": 176, "label": "知识点", "start_offset": 0, "end_offset": 4}], "relations": []}
+{"id": 144, "text": "想得到\"2018-04-11 22时12分10秒\"(时间忽略),模式正确的是?：public class SimpleDateFormatDemo {public static void main(String[] args) throws ParseException {//此处代码应填写Date date = new Date();String s = sdf.format(date);System.out.println(s);}}", "entities": [], "relations": []}
+{"id": 145, "text": "下列有关单向链表说法不正确的是？ （）", "entities": [{"id": 177, "label": "知识点", "start_offset": 4, "end_offset": 8}], "relations": []}
+{"id": 146, "text": "下面关于哈希表特点描述错误的是？（）", "entities": [{"id": 178, "label": "知识点", "start_offset": 4, "end_offset": 7}], "relations": []}
+{"id": 147, "text": "对Map集合遍历可以根据键找值的方法说法正确的是?（）", "entities": [{"id": 179, "label": "知识点", "start_offset": 1, "end_offset": 6}], "relations": []}
+{"id": 148, "text": "下面获取String类的字节码对象正确的是（）", "entities": [{"id": 180, "label": "知识点", "start_offset": 4, "end_offset": 10}], "relations": []}
+{"id": 149, "text": "请判断以下哪条语句是给person表添加age字段( )", "entities": [{"id": 181, "label": "知识点", "start_offset": 17, "end_offset": 18}], "relations": []}
+{"id": 150, "text": "如果一个字段的数据必须来源另一个表的主键,那么要在这个字段上建立（）", "entities": [{"id": 182, "label": "知识点", "start_offset": 18, "end_offset": 20}], "relations": []}
+{"id": 151, "text": "在未使用C3P0连接池之前的状态说法错误的是（）", "entities": [{"id": 183, "label": "知识点", "start_offset": 4, "end_offset": 11}], "relations": []}
+{"id": 152, "text": "下列哪个为有参数、有返回值的函数式接口 : (  )", "entities": [{"id": 184, "label": "知识点", "start_offset": 6, "end_offset": 8}, {"id": 185, "label": "知识点", "start_offset": 10, "end_offset": 13}], "relations": []}
+{"id": 153, "text": "想要在 测试文件 当中显示数据是 helloworld 其中hello是第一行,world是第二行。在Windows操作系统中有效代码如下:public static void main(String[] args) throws Exception {FileWriter fw = new FileWriter(\"测试文件.txt\");fw.write(\"需要填写代码\");fw.close();}请问：在需要填写代码处，应该如下填写代码? (  )", "entities": [{"id": 186, "label": "知识点", "start_offset": 51, "end_offset": 62}], "relations": []}
+{"id": 154, "text": "已知在硬盘: F:4.txt 文件中保存字符串数据：尚硅谷尚硅谷程序员硅谷大厂硅谷学院注意：1)该文件以GBK编码保存的。2)idea工作环境默认编码方式是UTF-8。观察下列代码，以下说法正确的是：(  )InputStreamReader isr = new InputStreamReader(new FileInputStream(\"F:4.txt\"),\"GBK\");OutputStreamWriter w = new OutputStreamWriter(new FileOutputStream(\"F:3.txt\"),\"utf8\");char[] buffer = new char[1024];int len = -1;while((len = isr.read(buffer)) != -1){w.write(buffer, 0, len);}isr.close();w.close();", "entities": [{"id": 187, "label": "知识点", "start_offset": 20, "end_offset": 23}], "relations": []}
+{"id": 155, "text": "在thymeleaf中，有关循环判断的语句 正确的是（）", "entities": [{"id": 188, "label": "知识点", "start_offset": 1, "end_offset": 10}, {"id": 189, "label": "知识点", "start_offset": 14, "end_offset": 18}], "relations": []}
+{"id": 156, "text": "关于ref描述正确的是", "entities": [{"id": 190, "label": "知识点", "start_offset": 2, "end_offset": 5}], "relations": []}
+{"id": 157, "text": "阅读如下代码，请问两处console的输出结果为（）var Product = {count: 1,getCount: function () {return this.count++;}};console.log(Product.getCount());var func = Product.getCount;console.log(func());", "entities": [{"id": 191, "label": "知识点", "start_offset": 4, "end_offset": 6}], "relations": []}
+{"id": 158, "text": "以下哪个标签用于引入公共资源的标签？", "entities": [{"id": 192, "label": "知识点", "start_offset": 15, "end_offset": 17}], "relations": []}
+{"id": 159, "text": "Linux中权限最大的账户是：", "entities": [{"id": 193, "label": "知识点", "start_offset": 0, "end_offset": 5}, {"id": 194, "label": "知识点", "start_offset": 6, "end_offset": 8}], "relations": []}
+{"id": 160, "text": "观察系统当前进程的运行情况的命令是", "entities": [{"id": 195, "label": "知识点", "start_offset": 0, "end_offset": 4}], "relations": []}

@@ -66,34 +66,19 @@ if __name__ == '__main__':
     # index.create_full_text_index('技术方向_全局索引','技术方向','name')
     # index.create_vector_index('技术方向_向量索引','技术方向','name','embedding')
 
-    index.create_full_text_index('学科_全局索引', '学科', 'name')
-    index.create_vector_index('学科_向量索引', '学科', 'name', 'embedding')
-
-    index.create_full_text_index('课程_全局索引', '课程', 'name')
-    index.create_vector_index('课程_向量索引', '课程', 'name', 'embedding')
-
-    index.create_full_text_index('章节_全局索引', '章节', 'name')
-    index.create_vector_index('章节_向量索引', '章节', 'name', 'embedding')
+    # index.create_full_text_index('学科_全局索引', '学科', 'name')
+    # index.create_vector_index('学科_向量索引', '学科', 'name', 'embedding')
+    #
+    # index.create_full_text_index('课程_全局索引', '课程', 'name')
+    # index.create_vector_index('课程_向量索引', '课程', 'name', 'embedding')
+    #
+    # index.create_full_text_index('章节_全局索引', '章节', 'name')
+    # index.create_vector_index('章节_向量索引', '章节', 'name', 'embedding')
 
     index.create_full_text_index('知识点_全局索引', '知识点', 'name')
     index.create_vector_index('知识点_向量索引', '知识点', 'name', 'embedding')
 
-    # index_name = 'trademark_full_vector_index'
-    # keyword_index_name = 'trademark_full_text_index'
-    #
-    # embedding_model = HuggingFaceEmbeddings(model_name='BAAI/bge-base-zh-v1.5',
-    #                                              encode_kwargs={'normalize_embedding': True}, )
-    #
-    # store = Neo4jVector.from_existing_index(
-    #     embedding_model,
-    #     url=config.NEO4J_CONFIG['uri'],
-    #     username=config.NEO4J_CONFIG['auth'][0],
-    #     password=config.NEO4J_CONFIG['auth'][1],
-    #     index_name = index_name,
-    #     keyword_index_name = keyword_index_name,
-    #     search_type=SearchType.HYBRID
-    # )
-    # print(store.similarity_search('Apple',k = 1)[0].page_content)
+
 
 
 
